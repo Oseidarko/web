@@ -1,0 +1,30 @@
+header,footer {
+    background-color: #ffd54f;
+    color: black;
+}
+table, th, td { border: 1px solid black; border-collapse: collapse; }
+
+th, td { padding: 8px; }
+
+section { margin-bottom: 20px;
+}
+
+header, footer { background-color: #ffd54f;
+     padding: 20px; 
+     text-align: center;
+ }
+
+#table1 { width: 100%; 
+    margin-bottom: 20px;
+    background-color: green;
+ }
+
+#table2 { width: 100%; 
+    margin-bottom: 20px;
+    background-color: greenyellow;
+ }
+
+#table3 { width: 100%;
+     margin-bottom: 20px;
+     background-color: red;
+ }

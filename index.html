@@ -1,24 +1,29 @@
 <!DOCTYPE html>
-  <!DOCTYPE html>
   <html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>A BRIEF INTRO TO COMPUTER ENGINEERING AT KNUST</title>
-  <head>
-    <h1>Welcome to computer engineering at KNUST</h1>
-      <img src="html example image.png" alt="KNUST project">
   </head>
   <body>
+    <header>
+    <h1>Welcome to computer engineering at KNUST</h1>
+      <img src="images/knustlogo.jpg" alt="KNUST LOGO" width="200" height="200">
     <p><strong>Computer engineering </strong> encompasses the combination of <em> electrical engineering</em>  and <em>computer science</em> </p>
-    <p>In level 100 <em>first semester</em> you take courses in the table below:</p>
-    <table border="9">
+    </header>
+    <main>
+      <section>
+        <h2>Level 100, First Semester</h2>
+        <p>In level 100 <em>first semester</em> you take courses in the table below:</p>
+    <table id="table1">
       <tr>
-        <th>Course Code</th>
-        <th>Course Title</th>
-        <th>Credit Hours</th>
-        <th>Brief Description</th>
+        <th scope="col">Course Code</th>
+        <th scope="col">Course Title</th>
+        <th scope="col">Credit Hours</th>
+        <th scope="col">Brief Description</th>
       </tr>
+      <tr>
         <td>ME 161</td>
         <td>BASIC MECHANICS</td>
         <td>3</td>
@@ -35,7 +40,8 @@
         <td>ENVIRONMENTAL STUDIES</td>
         <td>2</td>
         <td>...</td>
-      </tr> <tr>
+      </tr>
+       <tr>
         <td>CE 042</td>
         <td>ENGINEERING TECHNOLOGY</td>
         <td>2</td>
@@ -47,7 +53,6 @@
         <td>4</td>
         <td>...</td>
       </tr> 
-
         <tr>
         <td>ME 159 </td>
         <td>TECHNICAL DRAWING</td>
@@ -61,15 +66,16 @@
         <td>...</td>
       </tr>
         </table>
-    </div>
-       <br>
-    <p>In level 100 <em>second semester</em> you take courses in the table below:</p><br>
-        <table border="9">
+        </section>
+       <section>
+    <h2>Level 100, Second Semester</h2>
+        <p>In level 100 <em>second semester</em> you take courses in the table below:</p>
+        <table id="table2">
        <tr>
-        <th>Course Code</th>
-        <th>Course Title</th>
-        <th>Credit Hours</th>
-        <th> Brief description</th>
+        <th scope="col">Course Code</th>
+        <th scope="col">Course Title</th>
+        <th scope="col">Credit Hours</th>
+        <th scope="col">Brief Description</th>
       </tr>
       <tr>
         <td>MATHS 152</td>
@@ -100,15 +106,13 @@
         <td>BASIC ELECTRONICS</td>
         <td>3</td>
         <td>...</td>
-      </tr>
-            
+      </tr> 
       <tr>
         <td>EE 172</td>
         <td>ELECTRICAL MACHINES</td>
         <td>3</td>
         <td>...</td>
       </tr>
-
       <tr>
         <td>EE 151</td>
         <td>INTRODUCTION TO <br>INFORMATION TECHNOLOGY</td>
@@ -116,16 +120,18 @@
         <td>...</td>
       </tr>
        </table>
-      <br>
-        <p>  The table below shows the courses you take in level 200 <em>first semester</em>:<br></p>
-      <table border="9">
+       </section>
+      <section>
+        <h2>Level 200, First Semester</h2>  
+        <p>  The table below shows the courses you take in level 200 <em>first semester</em>:</p>
+      <table id="table3">
        <tr>
-        <th>Course Code</th>
-        <th>Course Title</th>
-        <th>Credit Hours</th>
-        <th>Brief Description</th>
+        <th scope="col">Course Code</th>
+        <th scope="col">Course Title</th>
+        <th scope="col">Credit Hours</th>
+        <th scope="col">Brief Description</th>
        </tr>
-      <tr>
+       <tr>
            <td>MATHS 251</td>
         <td>DIFFERENTIAL EQUATION</td>
         <td>4</td>
@@ -151,7 +157,7 @@
       </tr>
       <tr>
         <td>COE 291</td>
-        <td> COMPUTER ENGINEERING <BR> LAB I</td>
+        <td> COMPUTER ENGINEERING LAB I</td>
         <td>...</td>
         <td>...</td>
       </tr> 
@@ -163,17 +169,48 @@
       </tr>
       <tr>
         <td>TE 271</td>
-        <td> ANALOGUE COMMUNICA-<BR>TION  SYSTEM</td>
+        <td> ANALOGUE COMMUNICATION  SYSTEM</td>
         <td>...</td>
         <td>...</td>
       </tr>
-       </table>
-
-         <p> In case you want to visit <i>KNUST  official website </i> , <a href="https://www.knust.edu.gh">click here</a>.</p>
-      <footer>
+      </table>
+      </section>
+        <p> In case you want to visit <i>KNUST  official website </i> , <a href="https://www.knust.edu.gh">click here</a>.</p>
+         <section id="contact">
+      <h2>Contact</h2>
+      <form id="contact-form" action="#" method="post">
+        <p>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+        </p>
+        <p>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="topic">Topic:</label>
+          <select id="topic" name="topic">
+            <option value="question">Question</option>
+            <option value="feedback">Feedback</option>
+          </select>
+        </p>
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="4" cols="40"></textarea>
+        </p>
+        <p>
+          <input type="checkbox" id="subscribe" name="subscribe">
+          <label for="subscribe">Send me updates</label>
+        </p>
+        <button type="submit">Send</button>
+      </form>
+      <p id="form-message"></p>
+    </section>
+  </main>
+    <footer>
           <p>Copyright &copy; 2026 KNUST Computer Engineering Department. All rights reserved.</p>
-          <p><a href="about.html">About Us</a></p>
-       </footer>
-       
+          <p><a href="about.html">About Developer</a></p>
+      </footer>
+       <script src="script.js"></script>
   </body>
-  </html>
+</html>
